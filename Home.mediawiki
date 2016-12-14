@@ -1,3 +1,4 @@
+<span style="background:#00FF00"> TEXT </span>
 
 {| class="wikitable"
 ! colspan="3" | After !! colspan="3" | Changes
