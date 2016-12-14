@@ -10,3 +10,15 @@
 |-
 | <nowiki>#</nowiki>2 || Must Have || colspan="2" | Need to update Template title ——>"Bring your own template" || Done || 
 |}
+
+{| class="wikitable"
+! colspan="3" | After !! colspan="3" | Changes
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]]
+|-
+! NO. !! Priority !! colspan="2" | UI Improvement Suggestions !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>1 || Must Have || colspan="2" | Need to remove Filter button || Done || 
+|-
+| <nowiki>#</nowiki>2 || Must Have || colspan="2" | Need to update Template title ——>"Bring your own template" || Done || 
+|}
