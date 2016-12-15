@@ -1,7 +1,9 @@
 {| class="wikitable"
-! colspan="3" | UI Issue !! colspan="3" | Design
+| colspan="6" | {|
+! UI Issue !! Design
 |-
-| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3" | 
+| [[https://github.com/bugforever/Test/blob/master/test.png]] || [[https://github.com/bugforever/Test/blob/master/test.png]]
+|}
 |-
 ! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
 |-
