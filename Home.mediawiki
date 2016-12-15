@@ -1,25 +1,100 @@
-<span style="background:#00FF00"> TEXT </span>
-
 {| class="wikitable"
-! colspan="3" | After !! colspan="3" | Changes
+! colspan="3" | UI Issue !! colspan="3" | Design
 |-
-| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]]
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3" | 
 |-
-! NO. !! Priority !! colspan="2" | UI Improvement Suggestions !! Status !! Feedback
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
 |-
-| <nowiki>#</nowiki>1 || Must Have || colspan="2" | Need to remove Filter button || Done || 
+| <nowiki>#</nowiki>1 || Medium || The welcome image does not fit in the browser and we should not allow scrolling in this page || || &nbsp; || &nbsp; ||  
 |-
-| <nowiki>#</nowiki>2 || Must Have || colspan="2" | Need to update Template title ——>"Bring your own template" || Done || 
-|}
-
-{| class="wikitable"
-! colspan="3" | After !! colspan="3" | Changes
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
 |-
-| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]]
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
 |-
-! NO. !! Priority !! colspan="2" | UI Improvement Suggestions !! Status !! Feedback
+| <nowiki>#</nowiki>2 || <b> High </b>|| A. Need to preselect it <br /> B. The required indicator * should be removed of Bluemix is by default pre-selected || || &nbsp; || &nbsp; || 
 |-
-| <nowiki>#</nowiki>1 || <span style="color:#ff0000">Must Have</span> || colspan="2" | Need to remove Filter button || Done || 
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
 |-
-| <nowiki>#</nowiki>2 || ''Must Have'' || colspan="2" | Need to update Template title ——>"Bring your own template" || Done || 
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>3 || <b> High </b>|| Need to directly display the hint text in the code editor box(please follow the design)|| || &nbsp; || &nbsp; || 
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>4 || Medium|| The dropdown triangle need to middle-aligned|| || &nbsp; || &nbsp; || 
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>5 || Medium|| "i" icons are not aligned to the texts || || &nbsp; || &nbsp; ||
+|-
+| <nowiki>#</nowiki>6 || <b> High </b>|| Clicked "Create" and it does not show the Instance page. Instead, it directly brings me to the Deployed INstances page - Logic Error || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>7 || <b> High </b>|| The 3 dots menu icon should be middle-aligned with the Instance Name || || &nbsp; || &nbsp; ||
+|-
+| <nowiki>#</nowiki>8 || <b> High </b>|| The instance name and instance| status should be bottom aligned || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>9 || <b> High </b>|| Really the owner is "IBM"? || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+[[https://github.com/bugforever/Test/blob/master/test.png]]
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>10 || Medium || Padding issue, please follow the design spec(right image) || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>11 || <b> High </b> || For the template with long name, the second/ third row should also be left-aligned. || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+[[https://github.com/bugforever/Test/blob/master/test.png]]
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>12 || Medium || The bottom-padding of button is now 24px, the redline in design spec is 46px || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>13 || Medium || Spacing issue of the vertical padding in the table header. || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>14 || Medium || The "View" link is obviously bigger than the other text. We need to make the size consistent. || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>15 || <b> High </b> || Text wrapping issue for long template name in card view. || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>16 || Low || The text should be "Application Services" in getting started page, and the arrow should be center align with the text "Application Services". || || &nbsp; || &nbsp; ||
+|-
+| colspan="3" | [[https://github.com/bugforever/Test/blob/master/test.png]] || colspan="3"|
+|-
+! NO. !! Priority !! UI Improvement Suggestions !! Owner !! Status !! Feedback
+|-
+| <nowiki>#</nowiki>17 || Low || Need paragraph separations || || &nbsp; || &nbsp; ||
+|-
 |}
